@@ -1,8 +1,8 @@
 const mongooose = require("mongoose");
 const taskSchema = new mongooose.Schema(
     {
-        TaskID:String,
-        Duration:Number,
+        name:String,
+        availableHours:Number,
         Impact:Number
     }
 );
